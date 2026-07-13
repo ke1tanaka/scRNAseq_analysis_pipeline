@@ -1,0 +1,75 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+
+# Single-cell / scRNA-seq
+scanpy
+anndata
+anndata2ri
+rpy2
+
+# QC, doublet detection, annotation
+celltypist
+torch
+transformers
+
+# Trajectory / pseudotime
+scFates
+palantir
+
+# Differential expression utilities
+sc-toolbox
+
+# Cell-cell communication
+liana
+decoupler
+gseapy
+session-info
+
+# Gene regulatory network inference (SCENIC)
+pyscenic
+loompy
+
+# Perturbation analysis (Mixscape, etc.)
+pertpy
+
+# Progress bars / misc utilities
+tqdm
+
+# Excel export / conversion
+openpyxl
+
+# Volcano / MA plot label placement
+adjustText
+
+# ---------------------------------------------------------------------------
+# R dependencies (installed separately via conda/Bioconductor, not pip)
+#
+# Called from Python through rpy2 / anndata2ri, required for notebooks
+# 00, 02, 03, and 11:
+#   R (>= 4.0)
+#   SoupX
+#   Seurat
+#   scater
+#   scDblFinder
+#   BiocParallel
+#   scran
+#   scry
+#   reticulate
+#   ggplot2
+#   tidyr
+#   dplyr
+#   purrr
+#   tibble
+#
+# Run directly as an R script for GO_analysis.R (pathway enrichment):
+#   genekitr
+#   geneset
+#   cowplot
+#   stringr
+#   labeling
+# ---------------------------------------------------------------------------

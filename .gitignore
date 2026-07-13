@@ -1,0 +1,11 @@
+# SLURM logs
+slurm-*.out
+*.log
+
+# OS/editor junk
+.DS_Store
+*.swp
+
+# Jupyter notebook junk
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
